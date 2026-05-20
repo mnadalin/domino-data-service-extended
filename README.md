@@ -1282,14 +1282,14 @@ Original documentation © IBM/HCL. All rights reserved.
 
 This repository contains a Markdown conversion of the original material, with additional notes, clarifications, and modern JavaScript examples.
 
-© 2026 Devangarde. Formatting, supplemental content, and examples in this repository are provided as a developer reference for the IBM/HCL Domino Data Service REST API. No ownership of the original IBM/HCL content is claimed.
+© 2026 Massimo Nadalin - Devangarde. Formatting, supplemental content, and examples in this repository are provided as a developer reference for the IBM/HCL Domino Data Service REST API. No ownership of the original IBM/HCL content is claimed.
 
 ---
 
 ## Informational Use Disclaimer
 
-This repository is distributed by Devangarde for informational purposes only. It is based on publicly available IBM documentation and practical implementation experience.
+This repository is distributed for informational purposes only. It is based on publicly available IBM documentation and practical implementation experience.
 
-Devangarde makes no representations or warranties, express or implied, regarding the accuracy, completeness, or fitness for a particular purpose of the information provided here. Devangarde shall not be liable for any errors, omissions, or any outcomes resulting from the use of this material. Users are responsible for verifying the information before applying it in a production environment.
+The author makes no representations or warranties, express or implied, regarding the accuracy, completeness, or fitness for a particular purpose of the information provided here. The author shall not be liable for any errors, omissions, or any outcomes resulting from the use of this material. Users are responsible for verifying the information before applying it in a production environment.
 
 Nothing in this repository constitutes professional, legal, or technical advice. References to third-party products, services, or documentation are provided for convenience only and do not imply endorsement.
